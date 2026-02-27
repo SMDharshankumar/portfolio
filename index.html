@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Dharshan Kumar S M - Final Year Computer Science Student | Aspiring Python Developer & Full Stack Developer">
+    <title>Dharshan Kumar S M | Portfolio</title>
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo"></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" style="padding-left: 80px;">
+            <div class="hero-text fade-in">
+                <h1 class="hero-name">Dharshan Kumar S M</h1>
+                <p class="hero-tagline">Building Secure & Scalable Digital Solutions</p>
+                <p class="hero-intro">
+                    Final Year Computer Science Student passionate about Python Development, 
+                    Full Stack Development, and Cybersecurity. Dedicated to creating innovative 
+                    solutions that make a difference.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="resume.pdf" download class="btn btn-outline">Download Resume</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual fade-in">
+                <div class="hero-circle">
+                    <div class="hero-circle-inner">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="about-content fade-in">
+                <div class="about-card">
+                    <p>
+                        Motivated and detail-oriented Computer Science student with strong foundations 
+                        in Python, Web Development, and Cybersecurity. Passionate about solving real-world 
+                        problems using technology. I am constantly learning and exploring new technologies 
+                        to stay updated with industry trends.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL Basics</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>MERN Stack</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Computing</h3>
+                </div>
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3>MS Office</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-content">
+                        <h3 class="project-title">Packet Sniffer</h3>
+                        <p class="project-description">
+                            Python-based tool to capture and analyze TCP/UDP/HTTP traffic in real-time. 
+                            Provides detailed insights into network traffic patterns.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Socket Programming</span>
+                            <span>Network Analysis</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-content">
+                        <h3 class="project-title">Phishing URL Detector</h3>
+                        <p class="project-description">
+                            Python-based security tool that detects suspicious URLs using heuristic analysis. 
+                            Helps identify potential phishing attempts.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>URL Analysis</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-content">
+                        <h3 class="project-title">Business Website</h3>
+                        <p class="project-description">
+                            Developed and deployed a responsive business website with Google Maps integration 
+                            and WhatsApp contact support for seamless customer engagement.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Google Maps API</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Internship & Experience</h2>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">4 weeks</span>
+                        <h3>Full Stack Web Development Intern</h3>
+                        <h4>KOSOFT</h4>
+                        <p>Developed full-stack web applications and gained practical experience 
+                           in modern web development technologies.</p>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">6 Weeks</span>
+                        <h3>MERN Stack Intern</h3>
+                        <h4>AICTE</h4>
+                        <p>Completed intensive internship focused on MongoDB, Express.js, React, 
+                           and Node.js development.</p>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">1 Week</span>
+                        <h3>SAP role intern</h3>
+                        <h4>TITAN</h4>
+                        <p>Attended a 1-week offline internship at TITAN Watches, gaining exposure to SAP-based ERP systems in a corporate environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>National Level Winner</h3>
+                    <p>Design Warrior, DOTZ v12.0</p>
+                    <span class="achievement-org">Anna University</span>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Fundamentals of Deep Learning</h3>
+                    <p>Certification Program</p>
+                    <span class="achievement-org">NVIDIA</span>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-vr-cardboard"></i>
+                    </div>
+                    <h3>Mobile VR and AI</h3>
+                    <p>Online Certification</p>
+                    <span class="achievement-org">NPTEL - IIT Mandi</span>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fab fa-salesforce"></i>
+                    </div>
+                    <h3>Salesforce Developer</h3>
+                    <p>Certification</p>
+                    <span class="achievement-org">Naan Mudhalvan</span>
+                </div>
+
+                <div class="achievement-card fade-in">
+                    <div class="achievement-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Responsible Vulnerability Disclosure</h3>
+                    <p>Acknowledgment for Security Research</p>
+                    <span class="achievement-org">Bug Bounty Program</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Education</h2>
+            <div class="education-grid">
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>B.Sc Computer Science</h3>
+                    <p class="education-grade">CGPA: 8</p>
+                    <p class="education-institution">Adhiparasakthi Engineering College</p>
+                    <span class="education-year">2022 – present</span>
+                </div>
+
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>HSC</h3>
+                    <p class="education-grade">67%</p>
+                    <p class="education-institution">Higher Secondary Education</p>
+                    <span class="education-year">2020 – 2022</span>
+                </div>
+
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>SSLC</h3>
+                    <p class="education-grade">66%</p>
+                    <p class="education-institution">Secondary School Education</p>
+                    <span class="education-year">2020</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Contact</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info fade-in">
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 9342084479</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>smdharshan2004@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <a href="#" target="_blank">www.linkedin.com/in/dharshan-kumar-s-m-b1a03833a</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="#" target="_blank">https://github.com/SMDharshankumar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form fade-in">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Dharshan Kumar S M. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
